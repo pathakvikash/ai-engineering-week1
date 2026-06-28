@@ -1,0 +1,58 @@
+# Python
+## Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+## C extensions
+*.so
+
+## Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Secrets - DO NOT COMMIT TO VERSION CONTROL
+.env
+.env.*
+!.env.example
+
+# Virtual Environments
+.env/
+.venv/
+env/
+venv/
+myenv/
+
+# Logs
+logs/
+*.log
+
+# IDE / Editor specific
+.idea/
+.vscode/
+*.swp
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/

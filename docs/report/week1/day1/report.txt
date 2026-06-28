@@ -1,0 +1,5 @@
+-- Modern OpenAI API integration
+-- error handling
+-- Logging and session management
+-- Token counting and cost tracking
+-- Environment variables and configuration

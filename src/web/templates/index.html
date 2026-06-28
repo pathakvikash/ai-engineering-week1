@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Foundation Chat</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; background: #f4f4f9; }
+        h1 { color: #333; }
+        form { margin-bottom: 20px; }
+        input[type="text"], textarea {
+            width: 100%; padding: 10px; margin: 8px 0;
+            border: 1px solid #ccc; border-radius: 6px; font-size: 14px;
+        }
+        button {
+            padding: 10px 20px; background: #0078d7; color: white;
+            border: none; border-radius: 6px; cursor: pointer; font-size: 14px;
+        }
+        button:hover { background: #005fa3; }
+        .chat-box {
+            background: white; border: 1px solid #ddd; border-radius: 6px;
+            padding: 15px; max-width: 600px; margin-bottom: 20px;
+        }
+        .user { color: #0078d7; font-weight: bold; }
+        .ai { color: #333; }
+        .entry { margin-bottom: 15px; padding-bottom: 10px; border-bottom: 1px solid #eee; }
+    </style>
+</head>
+<body>
+    <h1>Chat with AI</h1>
+    <form method="post" action="/chat">
+        <label for="system_prompt">System Prompt:</label>
+        <textarea name="system_prompt" rows="2" placeholder="Enter system prompt...">{{ system_prompt }}</textarea>
+        <label for="user_message">Your Message:</label>
+        <input type="text" name="user_message" placeholder="Type your message..." required>
+        <button type="submit">Send</button>
+    </form>
+    <div class="chat-box">
+        <h2>Conversation</h2>
+        {% for entry in conversation %}
+        <div class="entry">
+            <div class="user">You:</div>
+            <div>{{ entry.user_input }}</div>
+            <div class="ai">AI:</div>
+            <div>{{ entry.ai_response }}</div>
+        </div>
+        {% endfor %}
+    </div>
+</body>
+</html>

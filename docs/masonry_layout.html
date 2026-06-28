@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<style>
+    .masonry-container {
+        margin: 0 auto;
+        width: min(1000px, 100%);
+        columns: 4 300px;
+        column-gap: 16px;
+    }
+
+    .masonry-items {
+        display: block;
+        margin-bottom: 16px;
+        width: 100%;
+    }
+</style>
+
+<body>
+    <div class="masonry-container">
+
+    </div>
+</body>
+
+<script>
+    let container = document.getElementsByClassName("masonry-container")
+
+    let urls = ["https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.NBz9QDp5394msm2-mmmfSQHaFD%3Fpid%3DApi&f=1&ipt=4d509263f161a79a14d055802514c0b2c0b28d91a9cf836c250a9b3ccd2e5253&ipo=images", "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.xiaaFvo3CkDkR52Zv6fN_QHaD8%3Fpid%3DApi&f=1&ipt=24ff07c1709306b6a605952678e717792b0d561b7563a7180a4ef1fcfaa4a7cf&ipo=images", "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.MBGnE7J9YB6gVtgrDDsXvQHaE8%3Fpid%3DApi&f=1&ipt=ccfed51f420211fe8a92c304471a02d3b71d3c91507e91fa7ce4193f257f8394&ipo=images", "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.OaOEivw2gnDFF-9cugKovQHaDp%3Fpid%3DApi&f=1&ipt=963ba87f0d9024d99aa913ea0cd4a7d522b41c8021be0ee7762e895dcfa54153&ipo=images", "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.NBz9QDp5394msm2-mmmfSQHaFD%3Fpid%3DApi&f=1&ipt=4d509263f161a79a14d055802514c0b2c0b28d91a9cf836c250a9b3ccd2e5253&ipo=images", "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.xiaaFvo3CkDkR52Zv6fN_QHaD8%3Fpid%3DApi&f=1&ipt=24ff07c1709306b6a605952678e717792b0d561b7563a7180a4ef1fcfaa4a7cf&ipo=images", "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.MBGnE7J9YB6gVtgrDDsXvQHaE8%3Fpid%3DApi&f=1&ipt=ccfed51f420211fe8a92c304471a02d3b71d3c91507e91fa7ce4193f257f8394&ipo=images", "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.OaOEivw2gnDFF-9cugKovQHaDp%3Fpid%3DApi&f=1&ipt=963ba87f0d9024d99aa913ea0cd4a7d522b41c8021be0ee7762e895dcfa54153&ipo=images", "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.NBz9QDp5394msm2-mmmfSQHaFD%3Fpid%3DApi&f=1&ipt=4d509263f161a79a14d055802514c0b2c0b28d91a9cf836c250a9b3ccd2e5253&ipo=images", "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.xiaaFvo3CkDkR52Zv6fN_QHaD8%3Fpid%3DApi&f=1&ipt=24ff07c1709306b6a605952678e717792b0d561b7563a7180a4ef1fcfaa4a7cf&ipo=images", "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.MBGnE7J9YB6gVtgrDDsXvQHaE8%3Fpid%3DApi&f=1&ipt=ccfed51f420211fe8a92c304471a02d3b71d3c91507e91fa7ce4193f257f8394&ipo=images", "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.OaOEivw2gnDFF-9cugKovQHaDp%3Fpid%3DApi&f=1&ipt=963ba87f0d9024d99aa913ea0cd4a7d522b41c8021be0ee7762e895dcfa54153&ipo=images", "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.NBz9QDp5394msm2-mmmfSQHaFD%3Fpid%3DApi&f=1&ipt=4d509263f161a79a14d055802514c0b2c0b28d91a9cf836c250a9b3ccd2e5253&ipo=images", "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.xiaaFvo3CkDkR52Zv6fN_QHaD8%3Fpid%3DApi&f=1&ipt=24ff07c1709306b6a605952678e717792b0d561b7563a7180a4ef1fcfaa4a7cf&ipo=images", "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.MBGnE7J9YB6gVtgrDDsXvQHaE8%3Fpid%3DApi&f=1&ipt=ccfed51f420211fe8a92c304471a02d3b71d3c91507e91fa7ce4193f257f8394&ipo=images", "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.OaOEivw2gnDFF-9cugKovQHaDp%3Fpid%3DApi&f=1&ipt=963ba87f0d9024d99aa913ea0cd4a7d522b41c8021be0ee7762e895dcfa54153&ipo=images", "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.NBz9QDp5394msm2-mmmfSQHaFD%3Fpid%3DApi&f=1&ipt=4d509263f161a79a14d055802514c0b2c0b28d91a9cf836c250a9b3ccd2e5253&ipo=images", "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.xiaaFvo3CkDkR52Zv6fN_QHaD8%3Fpid%3DApi&f=1&ipt=24ff07c1709306b6a605952678e717792b0d561b7563a7180a4ef1fcfaa4a7cf&ipo=images", "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.MBGnE7J9YB6gVtgrDDsXvQHaE8%3Fpid%3DApi&f=1&ipt=ccfed51f420211fe8a92c304471a02d3b71d3c91507e91fa7ce4193f257f8394&ipo=images", "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.OaOEivw2gnDFF-9cugKovQHaDp%3Fpid%3DApi&f=1&ipt=963ba87f0d9024d99aa913ea0cd4a7d522b41c8021be0ee7762e895dcfa54153&ipo=images", "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.NBz9QDp5394msm2-mmmfSQHaFD%3Fpid%3DApi&f=1&ipt=4d509263f161a79a14d055802514c0b2c0b28d91a9cf836c250a9b3ccd2e5253&ipo=images", "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.xiaaFvo3CkDkR52Zv6fN_QHaD8%3Fpid%3DApi&f=1&ipt=24ff07c1709306b6a605952678e717792b0d561b7563a7180a4ef1fcfaa4a7cf&ipo=images", "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.MBGnE7J9YB6gVtgrDDsXvQHaE8%3Fpid%3DApi&f=1&ipt=ccfed51f420211fe8a92c304471a02d3b71d3c91507e91fa7ce4193f257f8394&ipo=images", "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.OaOEivw2gnDFF-9cugKovQHaDp%3Fpid%3DApi&f=1&ipt=963ba87f0d9024d99aa913ea0cd4a7d522b41c8021be0ee7762e895dcfa54153&ipo=images", "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.NBz9QDp5394msm2-mmmfSQHaFD%3Fpid%3DApi&f=1&ipt=4d509263f161a79a14d055802514c0b2c0b28d91a9cf836c250a9b3ccd2e5253&ipo=images", "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.xiaaFvo3CkDkR52Zv6fN_QHaD8%3Fpid%3DApi&f=1&ipt=24ff07c1709306b6a605952678e717792b0d561b7563a7180a4ef1fcfaa4a7cf&ipo=images", "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.MBGnE7J9YB6gVtgrDDsXvQHaE8%3Fpid%3DApi&f=1&ipt=ccfed51f420211fe8a92c304471a02d3b71d3c91507e91fa7ce4193f257f8394&ipo=images", "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.OaOEivw2gnDFF-9cugKovQHaDp%3Fpid%3DApi&f=1&ipt=963ba87f0d9024d99aa913ea0cd4a7d522b41c8021be0ee7762e895dcfa54153&ipo=images", "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.NBz9QDp5394msm2-mmmfSQHaFD%3Fpid%3DApi&f=1&ipt=4d509263f161a79a14d055802514c0b2c0b28d91a9cf836c250a9b3ccd2e5253&ipo=images", "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.xiaaFvo3CkDkR52Zv6fN_QHaD8%3Fpid%3DApi&f=1&ipt=24ff07c1709306b6a605952678e717792b0d561b7563a7180a4ef1fcfaa4a7cf&ipo=images", "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.MBGnE7J9YB6gVtgrDDsXvQHaE8%3Fpid%3DApi&f=1&ipt=ccfed51f420211fe8a92c304471a02d3b71d3c91507e91fa7ce4193f257f8394&ipo=images", "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.OaOEivw2gnDFF-9cugKovQHaDp%3Fpid%3DApi&f=1&ipt=963ba87f0d9024d99aa913ea0cd4a7d522b41c8021be0ee7762e895dcfa54153&ipo=images", "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.NBz9QDp5394msm2-mmmfSQHaFD%3Fpid%3DApi&f=1&ipt=4d509263f161a79a14d055802514c0b2c0b28d91a9cf836c250a9b3ccd2e5253&ipo=images", "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.xiaaFvo3CkDkR52Zv6fN_QHaD8%3Fpid%3DApi&f=1&ipt=24ff07c1709306b6a605952678e717792b0d561b7563a7180a4ef1fcfaa4a7cf&ipo=images", "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.MBGnE7J9YB6gVtgrDDsXvQHaE8%3Fpid%3DApi&f=1&ipt=ccfed51f420211fe8a92c304471a02d3b71d3c91507e91fa7ce4193f257f8394&ipo=images", "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.OaOEivw2gnDFF-9cugKovQHaDp%3Fpid%3DApi&f=1&ipt=963ba87f0d9024d99aa913ea0cd4a7d522b41c8021be0ee7762e895dcfa54153&ipo=images"]
+    function generate_items(urls) {
+        for (let i = 0; i < urls.length; i++) {
+            let item = document.createElement('img')
+            item.className = 'masonry-items'
+            item.width = '300px'
+            item.src = urls[i]
+            container[0].append(item)
+
+        }
+    }
+    generate_items(urls)
+</script>
+
+</html>

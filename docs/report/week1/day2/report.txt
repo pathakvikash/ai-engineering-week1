@@ -1,0 +1,3 @@
+-- Zero-Shot Prompting
+-- Few-Shot Prompting 
+-- Chain-of-Thought
